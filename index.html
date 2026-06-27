@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future Mart | فيوتشر مارت</title>
+  <meta name="description" content="فيوتشر مارت - اختيارك الذكي لكل يوم. متجر إلكتروني ثنائي اللغة لتجربة تسوق ذكية وموثوقة للمنتجات اليومية." />
+  <meta name="keywords" content="Future Mart, فيوتشر مارت, ecommerce, online shopping, electronics, beauty, fashion, Egypt" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#131921" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Future Mart | فيوتشر مارت" />
+  <meta property="og:description" content="Future Mart - Your Smart Choice Every Day. A modern bilingual marketplace for everyday products, secure checkout, order tracking, offers, and fast support." />
+  <meta property="og:url" content="https://futuremart.futuredimensionsco.com/" />
+  <meta property="og:image" content="https://futuremart.futuredimensionsco.com/assets/futuremart-logo.svg" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Future Mart | فيوتشر مارت" />
+  <meta name="twitter:description" content="فيوتشر مارت - اختيارك الذكي لكل يوم. منتجات يومية، عروض، سلة مشتريات، تتبع طلب، وتجربة تسوق سهلة." />
+  <link rel="icon" href="assets/futuremart-mark.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/styles.css?v=go-live-v19-final" />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"OnlineStore",
+    "name":"Future Mart",
+    "alternateName":"فيوتشر مارت",
+    "description":"Bilingual e-commerce marketplace for electronics, beauty, fashion, home essentials and gifts.",
+    "email":"info@futuredimensionsco.com",
+    "telephone":"+201123009008",
+    "paymentAccepted":"Cash, Card, E-wallet",
+    "currenciesAccepted":"EGP"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#shop" data-i18n="skip_to_shop">تخطى إلى المتجر</a>
+
+  <div class="top-strip">
+    <div class="top-strip__inner">
+      <span data-i18n="top_offer">عروض افتتاحية على منتجات مختارة — شحن مجاني للطلبات فوق 1500 جنيه</span>
+      <div class="top-actions">
+        <button class="ghost-link" id="langToggle" type="button" aria-label="Switch language">EN</button>
+        <a href="#track" data-i18n="track_order">تتبع الطلب</a>
+        <a href="#faq" data-i18n="help_center">المساعدة</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="main-header" id="home">
+    <div class="header-grid">
+      <a class="brand" href="#home" aria-label="Future Mart home">
+        <img src="assets/futuremart-logo.svg" alt="Future Mart logo" width="180" height="55" />
+      </a>
+
+      <div class="search-shell" role="search" aria-label="Product search">
+        <select id="searchCategory" aria-label="Search category">
+          <option value="all" data-i18n="all_categories">كل الأقسام</option>
+          <option value="tech" data-i18n="cat_tech">الإلكترونيات</option>
+          <option value="beauty" data-i18n="cat_beauty">العناية والجمال</option>
+          <option value="fashion" data-i18n="cat_fashion">الأزياء</option>
+          <option value="home" data-i18n="cat_home">المنزل والمعيشة</option>
+          <option value="gifts" data-i18n="cat_gifts">الهدايا</option>
+        </select>
+        <input id="searchInput" type="search" data-i18n-placeholder="search_placeholder" placeholder="ابحث عن منتج أو ماركة أو فئة..." autocomplete="off" aria-controls="productGrid" />
+        <button id="searchButton" type="button" data-i18n="search">بحث</button>
+        <div class="search-suggestions" id="searchSuggestions" aria-live="polite"></div>
+      </div>
+
+      <div class="header-actions">
+        <button class="header-chip account-chip" id="openAccount" type="button" aria-label="Customer account"><span>👤</span><strong id="sessionLabel">حسابي</strong></button>
+        <a class="header-chip admin-chip admin-only" id="openAdmin" href="admin.html" aria-label="Admin dashboard"><span>⚙️</span><strong id="adminChipLabel">الأدمن</strong></a>
+        <button class="header-chip" id="openWishlist" type="button" aria-label="Wishlist"><span>♡</span><strong id="wishlistCount">0</strong></button>
+        <button class="header-chip" id="openCompare" type="button" aria-label="Compare products"><span>⇄</span><strong id="compareCount">0</strong></button>
+        <button class="cart-button" id="openCart" type="button" aria-label="Open cart"><span>🛒</span><strong id="cartCount">0</strong></button>
+      </div>
+    </div>
+
+    <nav class="category-nav" aria-label="Marketplace navigation">
+      <a href="#deals" data-i18n="nav_deals">عروض اليوم</a>
+      <a href="#categories" data-i18n="nav_categories">الأقسام</a>
+      <a href="#shop" data-i18n="nav_shop">المتجر</a>
+      <a href="#about" data-i18n="nav_about">من نحن</a>
+      <a href="#policies" data-i18n="nav_policies">السياسات</a>
+      <a href="#track" data-i18n="nav_track">تتبع الطلب</a>
+      <a href="#account" id="accountNav">حسابي</a>
+      <a href="admin.html" id="adminNav" class="admin-only">لوحة الأدمن</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </nav>
+
+    <div class="marketplace-mega" aria-label="Quick navigation">
+      <a href="#shop" onclick="setCategory('tech')"><span>💻</span><strong data-global-i18n="mega_tech">إلكترونيات</strong><small data-global-i18n="mega_tech_sub">أجهزة وإكسسوارات</small></a>
+      <a href="#shop" onclick="setCategory('beauty')"><span>✨</span><strong data-global-i18n="mega_beauty">جمال وعناية</strong><small data-global-i18n="mega_beauty_sub">روتين يومي وهدايا</small></a>
+      <a href="#shop" onclick="setCategory('fashion')"><span>👕</span><strong data-global-i18n="mega_fashion">أزياء</strong><small data-global-i18n="mega_fashion_sub">قطع عملية ومميزة</small></a>
+      <a href="#shop" onclick="setCategory('home')"><span>🏠</span><strong data-global-i18n="mega_home">المنزل</strong><small data-global-i18n="mega_home_sub">تنظيم وراحة</small></a>
+      <a href="#deals"><span>⚡</span><strong data-global-i18n="mega_deals">عروض سريعة</strong><small data-global-i18n="mega_deals_sub">كوبونات وخصومات</small></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-content">
+        <div class="hero-brand-line" aria-label="Future Mart slogan">
+          <h1 class="brand-slogan" data-i18n="hero_title">فيوتشر مارت - اختيارك الذكي لكل يوم</h1>
+        </div>
+        <div class="brand-promise" data-i18n="brand_promise">تسوّق بثقة • منتجات مختارة • تجربة سهلة</div>
+
+        <p class="hero-description" data-global-i18n="hero_description">تسوّق بسهولة بين تشكيلة واسعة من المنتجات اليومية مع بحث سريع، فلاتر واضحة، ومزايا تساعدك على اختيار الأنسب.</p>
+        <div class="hero-proof-grid" aria-label="Marketplace proof points">
+          <div><strong>24/7</strong><span data-global-i18n="proof_support">دعم سريع</span></div>
+          <div><strong>14</strong><span data-global-i18n="proof_returns">يوم استرجاع</span></div>
+          <div><strong>SSL</strong><span data-global-i18n="proof_secure">جاهز للربط الآمن</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shop" data-i18n="start_shopping">ابدأ التسوق</a>
+          <a class="btn btn-secondary" href="#deals" data-i18n="view_deals">استعرض العروض</a>
+        </div>
+        <div class="trust-pills" aria-label="Store features">
+          <span data-i18n="pill_cod">دفع عند الاستلام</span>
+          <span data-i18n="pill_wallets">محافظ إلكترونية</span>
+          <span data-i18n="pill_returns">استرجاع واضح</span>
+          <span data-i18n="pill_tracking">تتبع الطلب</span>
+        </div>
+      </div>
+
+      <div class="hero-market-card" aria-label="Marketplace hero card">
+        <div class="market-toolbar"><span></span><span></span><span></span></div>
+        <div class="hero-card-header">
+          <strong data-i18n="daily_picks">اختيارات اليوم</strong>
+          <span data-i18n="cairo_fast">توصيل سريع لأي مكان</span>
+        </div>
+        <div class="hero-product-stack" id="heroProductStack"></div>
+        <div class="hero-stats">
+          <div><strong>16+</strong><span data-i18n="stat_products">منتج مختار</span></div>
+          <div><strong>5</strong><span data-i18n="stat_categories">أقسام</span></div>
+          <div><strong>4.7</strong><span data-i18n="stat_rating">متوسط تقييم</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-strip" aria-label="Customer benefits">
+      <div><span>🚚</span><strong data-i18n="service_1_title">شحن موثوق</strong><small data-i18n="service_1_text">تقدير واضح قبل التأكيد</small></div>
+      <div><span>🔐</span><strong data-i18n="service_2_title">دفع مرن</strong><small data-i18n="service_2_text">الدفع عند الاستلام، البطاقة، والمحفظة</small></div>
+      <div><span>⭐</span><strong data-i18n="service_3_title">تقييمات واضحة</strong><small data-i18n="service_3_text">مراجعات ومواصفات</small></div>
+      <div><span>🤝</span><strong data-i18n="service_4_title">دعم سريع</strong><small data-i18n="service_4_text">واتساب وبريد ونموذج</small></div>
+    </section>
+
+
+
+    <section class="section-pad global-showcase" aria-label="Global store capabilities">
+      <div class="section-heading centered">
+        <span class="eyebrow" data-global-i18n="global_eyebrow">مزايا التسوق</span>
+        <h2 data-global-i18n="global_title">كل ما تحتاجه لتجربة تسوق سهلة وواضحة في مكان واحد.</h2>
+      </div>
+      <div class="global-grid">
+        <article>
+          <span class="global-icon">🧭</span>
+          <h3 data-global-i18n="global_1_title">تصفح سريع ومنظم</h3>
+          <p data-global-i18n="global_1_text">أقسام واضحة، بحث حسب الفئة، اقتراحات بحث، وفرز حسب السعر أو التقييم أو الأحدث.</p>
+        </article>
+        <article>
+          <span class="global-icon">🛡️</span>
+          <h3 data-global-i18n="global_2_title">ثقة قبل الشراء</h3>
+          <p data-global-i18n="global_2_text">سياسات شحن واسترجاع وخصوصية ظاهرة، مع تفاصيل المنتج والمخزون وكود SKU.</p>
+        </article>
+        <article>
+          <span class="global-icon">📦</span>
+          <h3 data-global-i18n="global_3_title">شراء سهل من البداية للنهاية</h3>
+          <p data-global-i18n="global_3_text">سلة منظمة، كوبونات خصم، ملخص واضح للطلب، ورقم متابعة بعد الشراء.</p>
+        </article>
+        <article>
+          <span class="global-icon">⚙️</span>
+          <h3 data-global-i18n="global_4_title">خدمة منظمة خلف الكواليس</h3>
+          <p data-global-i18n="global_4_text">إدارة دقيقة للمنتجات والطلبات تساعد على تقديم تجربة شراء أكثر سلاسة للعميل.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories" class="section-pad categories-section">
+      <div class="section-heading centered">
+        <span class="eyebrow" data-i18n="categories_eyebrow">الأقسام الرئيسية</span>
+        <h2 data-i18n="categories_title">تنوع واضح يساعد العميل في العثور على المنتج بسرعة.</h2>
+      </div>
+      <div class="category-grid" id="categoryCards"></div>
+    </section>
+
+    <section id="deals" class="section-pad deals-section">
+      <div class="promo-banner">
+        <div>
+          <span class="eyebrow" data-i18n="deals_eyebrow">عرض خاص</span>
+          <h2 data-i18n="deals_title">عروض افتتاحية وكوبونات مختارة تمنحك قيمة أكبر مع كل طلب.</h2>
+          <p data-i18n="deals_text">استخدم كود FUTURE10 للحصول على خصم 10% على أول طلب ضمن حدود الكوبون.</p>
+        </div>
+        <div class="coupon-box">
+          <span data-i18n="coupon_label">كود الخصم</span>
+          <strong>FUTURE10</strong>
+          <a href="#shop" class="btn btn-light" data-i18n="shop_deals">استعرض العروض</a>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section id="flash" class="section-pad flash-section">
+      <div class="flash-shell">
+        <div class="flash-copy">
+          <span class="eyebrow" data-global-i18n="flash_eyebrow">Flash Deals</span>
+          <h2 data-global-i18n="flash_title">عروض متجددة على منتجات مختارة.</h2>
+          <p data-global-i18n="flash_text">اكتشف خصومات يومية على منتجات محددة لفترة محدودة.</p>
+        </div>
+        <div class="flash-timer" id="dealCountdown" aria-live="polite"></div>
+      </div>
+      <div id="dealProductStrip" class="deal-product-strip"></div>
+    </section>
+
+    <section id="shop" class="section-pad shop-section">
+      <div class="shop-header">
+        <div>
+          <span class="eyebrow" data-i18n="shop_eyebrow">المتجر</span>
+          <h2 data-i18n="shop_title">منتجات مختارة لاحتياجات يومية مختلفة</h2>
+          <p id="resultCount" class="result-count"></p>
+        </div>
+        <div class="shop-tools">
+          <select id="priceFilter" aria-label="Filter by price">
+            <option value="all" data-i18n="price_all">كل الأسعار</option>
+            <option value="300" data-i18n="price_300">أقل من 300 جنيه</option>
+            <option value="600" data-i18n="price_600">أقل من 600 جنيه</option>
+            <option value="1000" data-i18n="price_1000">أقل من 1000 جنيه</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured" data-i18n="sort_featured">الأكثر تميزًا</option>
+            <option value="priceLow" data-i18n="sort_low">السعر: من الأقل للأعلى</option>
+            <option value="priceHigh" data-i18n="sort_high">السعر: من الأعلى للأقل</option>
+            <option value="rating" data-i18n="sort_rating">الأعلى تقييمًا</option>
+            <option value="newest" data-i18n="sort_newest">الأحدث</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-row" id="filters"></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section-pad trust-section">
+      <div class="section-heading centered">
+        <span class="eyebrow" data-i18n="trust_eyebrow">لماذا فيوتشر مارت؟</span>
+        <h2 data-i18n="trust_title">ثقة ووضوح من أول زيارة حتى ما بعد البيع.</h2>
+      </div>
+      <div class="trust-grid">
+        <article><strong>01</strong><h3 data-i18n="trust_1_title">معلومات منتج كاملة</h3><p data-i18n="trust_1_text">صور، مواصفات، تقييم، مخزون، SKU، ومنتجات مشابهة.</p></article>
+        <article><strong>02</strong><h3 data-i18n="trust_2_title">شراء بدون تعقيد</h3><p data-i18n="trust_2_text">سلة واضحة، كوبونات، شحن محسوب، وطلب برقم تتبع.</p></article>
+        <article><strong>03</strong><h3 data-i18n="trust_3_title">دعم ما بعد البيع</h3><p data-i18n="trust_3_text">صفحة تتبع طلب، الأسئلة الشائعة، واتساب، والبريد الإلكتروني لخدمة العملاء.</p></article>
+      </div>
+    </section>
+
+    <section id="account" class="section-pad account-section">
+      <div class="section-heading centered">
+        <span class="eyebrow">Future Mart Account</span>
+        <h2 id="accountSectionTitle">حساب العميل والخصوصية</h2>
+        <p id="accountSectionLead">تسجيل دخول بالبريد الإلكتروني أو رقم الجوال، سجل طلبات، مفضلة، وجلسة خاصة لكل عميل.</p>
+      </div>
+      <div id="accountPanel" class="account-grid"></div>
+    </section>
+
+    <section id="adminPanel" class="section-pad admin-section" hidden>
+      <div class="section-heading centered">
+        <span class="eyebrow">Future Mart Admin</span>
+        <h2 id="adminSectionTitle">لوحة تحكم الأدمن</h2>
+        <p id="adminSectionLead">إضافة وتعديل وحذف المنتجات والصور، متابعة الطلبات، ومراقبة المخزون والمبيعات من مكان واحد.</p>
+      </div>
+      <div id="adminDashboard" class="admin-dashboard"></div>
+    </section>
+
+
+
+    <section id="experience" class="section-pad premium-experience">
+      <div class="experience-card">
+        <div>
+          <span class="eyebrow" data-global-i18n="experience_eyebrow">تجربة التسوق</span>
+          <h2 data-global-i18n="experience_title">تصميم مريح يساعدك على الوصول لما تحتاجه بسرعة.</h2>
+          <p data-global-i18n="experience_text">واجهة مرتبة، أقسام واضحة، وعناصر تساعدك على المقارنة واتخاذ قرار الشراء بسهولة.</p>
+          <div class="experience-actions">
+            <a class="btn btn-primary" href="#shop" data-global-i18n="experience_cta_shop">ابدأ التسوق</a>
+            <a class="btn btn-secondary" href="#account" data-global-i18n="experience_cta_account">افتح حسابك</a>
+          </div>
+        </div>
+        <div class="experience-mockup" aria-label="Future Mart premium app preview">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <strong>Future Mart</strong>
+            <span data-global-i18n="app_badge">مزايا عملية لتسوق أسهل</span>
+            <div class="phone-product-row"><span></span><span></span><span></span></div>
+            <div class="phone-cart-line"></div>
+            <div class="phone-cart-line short"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-pad about-section">
+      <div class="about-card">
+        <div>
+          <span class="eyebrow" data-i18n="about_eyebrow">من نحن</span>
+          <h2 data-i18n="about_title">فيوتشر مارت متجر إلكتروني مستقل لتجربة شراء عصرية.</h2>
+          <p data-i18n="about_text">نهدف إلى تقديم منتجات متنوعة بأسعار واضحة وتجربة تصفح سهلة، مع دعم ثنائي اللغة وخيارات دفع مناسبة للسوق المحلي.</p>
+        </div>
+        <div class="about-points">
+          <span data-i18n="about_point_1">منتجات مختارة ومراجعة قبل العرض</span>
+          <span data-i18n="about_point_2">سياسات واضحة للشحن والاسترجاع</span>
+          <span data-i18n="about_point_3">دعم سريع عبر القنوات المتاحة</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="policies" class="section-pad policy-section">
+      <div class="section-heading centered">
+        <span class="eyebrow" data-i18n="policy_eyebrow">الثقة والسياسات</span>
+        <h2 data-i18n="policy_title">كل ما يحتاجه العميل قبل الشراء.</h2>
+      </div>
+      <div class="policy-grid">
+        <article><span>🚚</span><h3 data-i18n="shipping_title">الشحن</h3><p data-i18n="shipping_text">يظهر تقدير الشحن قبل تأكيد الطلب. الشحن مجاني للطلبات المؤهلة، وتختلف الرسوم حسب المحافظة.</p></article>
+        <article><span>↩️</span><h3 data-i18n="returns_title">الاسترجاع</h3><p data-i18n="returns_text">يمكن طلب الاسترجاع خلال 14 يومًا للمنتجات غير المستخدمة وبحالتها الأصلية، مع استثناء المنتجات الشخصية المفتوحة.</p></article>
+        <article><span>🔒</span><h3 data-i18n="privacy_title">الخصوصية</h3><p data-i18n="privacy_text">تُستخدم بيانات العميل لإتمام الطلب، التواصل، وخدمة ما بعد البيع فقط، ولا يتم مشاركتها لأغراض غير لازمة.</p></article>
+        <article><span>✅</span><h3 data-i18n="terms_title">تأكيد الطلب</h3><p data-i18n="terms_text">يتم تأكيد الطلب بعد مراجعة بيانات التواصل، التوفر، وطريقة الدفع المختارة، ثم إرسال رقم الطلب للعميل.</p></article>
+      </div>
+    </section>
+
+    <section id="track" class="section-pad track-section">
+      <div class="track-card">
+        <div>
+          <span class="eyebrow" data-i18n="track_eyebrow">تتبع الطلب</span>
+          <h2 data-i18n="track_title">تابع حالة طلبك بسهولة.</h2>
+          <p data-i18n="track_text">اكتب رقم الطلب الذي يظهر بعد تأكيد الشراء، وسيتم عرض آخر حالة مسجلة للطلب.</p>
+        </div>
+        <form id="trackForm" class="track-form">
+          <label><span data-i18n="order_number">رقم الطلب</span><input id="trackInput" type="text" placeholder="FM-2026-0001" data-i18n-placeholder="order_number_ph" /></label>
+          <button class="btn btn-primary" type="submit" data-i18n="track_now">تتبع الآن</button>
+          <div id="trackResult" class="track-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section-pad faq-section">
+      <div class="section-heading centered">
+        <span class="eyebrow" data-i18n="faq_eyebrow">الأسئلة الشائعة</span>
+        <h2 data-i18n="faq_title">إجابات سريعة قبل الشراء.</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </section>
+
+    <section id="contact" class="section-pad contact-section">
+      <div class="contact-copy">
+        <span class="eyebrow" data-i18n="contact_eyebrow">تواصل معنا</span>
+        <h2 data-i18n="contact_title">خدمة عملاء سريعة لأي استفسار.</h2>
+        <p data-i18n="contact_text">يمكنك التواصل معنا بخصوص الطلبات، الشحن، الاسترجاع، أو اقتراح منتجات جديدة للمتجر.</p>
+        <div class="contact-cards">
+          <a href="mailto:info@futuredimensionsco.com">info@futuredimensionsco.com</a>
+          <a class="contact-phone" href="tel:+201123009008" dir="ltr">+20 112 300 9008</a>
+          <a href="https://wa.me/201123009008" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label><span data-i18n="form_name">الاسم</span><input type="text" data-i18n-placeholder="form_name_ph" placeholder="أدخل اسمك" required /></label>
+        <label><span data-i18n="form_email">البريد الإلكتروني</span><input type="email" data-i18n-placeholder="form_email_ph" placeholder="email@example.com" required /></label>
+        <label><span data-i18n="form_message">الرسالة</span><textarea rows="5" data-i18n-placeholder="form_message_ph" placeholder="أدخل رسالتك" required></textarea></label>
+        <button class="btn btn-primary" type="submit" data-i18n="send_message">إرسال</button>
+      </form>
+    </section>
+
+    <section class="newsletter-section section-pad" aria-label="Newsletter signup">
+      <div class="newsletter-card">
+        <div>
+          <span class="eyebrow" data-global-i18n="newsletter_eyebrow">Future Club</span>
+          <h2 data-global-i18n="newsletter_title">اشترك ليصلك جديد العروض والمنتجات أولًا.</h2>
+          <p data-global-i18n="newsletter_text">سجّل بريدك الإلكتروني لتصلك العروض الخاصة والمنتجات الجديدة أولًا.</p>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" required placeholder="email@example.com" aria-label="Newsletter email" />
+          <button class="btn btn-primary" type="submit" data-global-i18n="newsletter_button">اشترك الآن</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-overlay" id="closeCartOverlay"></div>
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart" tabindex="-1">
+      <div class="cart-head">
+        <div><strong data-i18n="cart_title">سلة المشتريات</strong><small id="cartSubLabel"></small></div>
+        <button id="closeCart" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="coupon-entry">
+        <input id="couponInput" type="text" placeholder="FUTURE10" aria-label="Coupon code" />
+        <button id="applyCoupon" type="button" data-i18n="apply_coupon">تطبيق</button>
+      </div>
+      <div class="cart-summary">
+        <div><span data-i18n="subtotal">الإجمالي الفرعي</span><strong id="subtotal">EGP 0</strong></div>
+        <div><span data-i18n="discount">الخصم</span><strong id="discount">EGP 0</strong></div>
+        <div><span data-i18n="estimated_shipping">الشحن المتوقع</span><strong id="shipping">EGP 0</strong></div>
+        <div class="total"><span data-i18n="total">الإجمالي</span><strong id="total">EGP 0</strong></div>
+        <button class="btn btn-primary full" id="checkoutBtn" type="button" data-i18n="checkout">إتمام الشراء</button>
+        <button class="btn btn-secondary full" id="clearCart" type="button" data-i18n="clear_cart">تفريغ السلة</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card product-modal-card" role="dialog" aria-modal="true" tabindex="-1">
+      <button class="modal-close" id="closeProduct" type="button" aria-label="Close product">×</button>
+      <div id="productDetails"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" tabindex="-1">
+      <button class="modal-close" id="closeCheckout" type="button" aria-label="Close checkout">×</button>
+      <span class="eyebrow" data-i18n="checkout_secure">Secure checkout</span>
+      <h2 data-i18n="checkout_title">بيانات الطلب</h2>
+      <p data-i18n="checkout_note">راجع بياناتك وطريقة الدفع. سيتم إنشاء رقم طلب يمكنك استخدامه في صفحة تتبع الطلب.</p>
+      <form class="checkout-form" id="checkoutForm">
+        <label><span data-i18n="full_name">الاسم الكامل</span><input required type="text" name="name" data-i18n-placeholder="full_name_ph" placeholder="اسم العميل" /></label>
+        <label><span data-i18n="phone">رقم الهاتف</span><input required type="tel" name="phone" data-i18n-placeholder="phone_ph" placeholder="رقم الهاتف المحمول" /></label>
+        <label><span data-i18n="governorate">المحافظة</span>
+          <select required id="governorateSelect" name="governorate">
+            <option value="cairo" data-i18n="gov_cairo">القاهرة</option>
+            <option value="giza" data-i18n="gov_giza">الجيزة</option>
+            <option value="alex" data-i18n="gov_alex">الإسكندرية</option>
+            <option value="dakahlia" data-i18n="gov_mansoura">الدقهلية</option>
+            <option value="other" data-i18n="gov_other">محافظة أخرى</option>
+          </select>
+        </label>
+        <label><span data-i18n="address">العنوان</span><textarea required rows="3" name="address" data-i18n-placeholder="address_ph" placeholder="العنوان بالتفصيل"></textarea></label>
+        <label><span data-i18n="payment_method">طريقة الدفع</span>
+          <select required name="payment">
+            <option value="cod" data-i18n="cod">الدفع عند الاستلام</option>
+            <option value="card" data-i18n="card">بطاقة بنكية</option>
+            <option value="wallet" data-i18n="wallet">محفظة إلكترونية</option>
+          </select>
+        </label>
+        <div class="checkout-mini-summary" id="checkoutMiniSummary"></div>
+        <button class="btn btn-primary full" type="submit" data-i18n="place_order">تأكيد الطلب</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="compareModal" aria-hidden="true">
+    <div class="modal-card wide-modal" role="dialog" aria-modal="true" tabindex="-1">
+      <button class="modal-close" id="closeCompare" type="button" aria-label="Close compare">×</button>
+      <span class="eyebrow" data-i18n="compare_eyebrow">مقارنة</span>
+      <h2 data-i18n="compare_title">مقارنة المنتجات</h2>
+      <div id="compareTable" class="compare-table"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal-card auth-card" role="dialog" aria-modal="true" tabindex="-1">
+      <button class="modal-close" id="closeAuth" type="button" aria-label="Close login">×</button>
+      <span class="eyebrow">Secure Access</span>
+      <h2 id="authTitle">دخول آمن للمتجر</h2>
+      <p id="authLead">ادخل بالإيميل أو رقم الجوال. يتم حفظ كلمة المرور بصيغة Hash داخل هذا النموذج التجريبي.</p>
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="active" id="loginTab">تسجيل الدخول</button>
+        <button type="button" id="registerTab">إنشاء حساب</button>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <label><span id="loginIdentifierLabel">البريد الإلكتروني أو رقم الجوال</span><input required name="identifier" type="text" autocomplete="username" placeholder="email@example.com أو 01000000000" /></label>
+        <label><span id="loginPasswordLabel">كلمة المرور</span><input required name="password" type="password" autocomplete="current-password" placeholder="••••••••" /></label>
+        <div class="security-note"><strong>🔐</strong><span id="securityNoteLogin">نموذج حماية أمامي: جلسة خاصة + كلمات مرور محفوظة كـ Hash. للإطلاق الحقيقي يلزم ربط Backend/SSL/OTP.</span></div>
+        <button class="btn btn-primary full" type="submit" id="loginSubmit">دخول</button>
+      </form>
+      <form id="registerForm" class="auth-form" hidden>
+        <label><span id="registerNameLabel">الاسم الكامل</span><input required name="name" type="text" autocomplete="name" placeholder="اسم العميل" /></label>
+        <label><span id="registerEmailLabel">البريد الإلكتروني</span><input required name="email" type="email" autocomplete="email" placeholder="email@example.com" /></label>
+        <label><span id="registerPhoneLabel">رقم الجوال</span><input required name="phone" type="tel" autocomplete="tel" placeholder="01000000000" /></label>
+        <label><span id="registerPasswordLabel">كلمة المرور القوية</span><input required name="password" minlength="8" type="password" autocomplete="new-password" placeholder="حروف كبيرة وصغيرة وأرقام ورمز" /></label>
+        <div class="password-rules" id="passwordRules">8 أحرف على الأقل + حرف كبير + حرف صغير + رقم + رمز.</div>
+        <button class="btn btn-primary full" type="submit" id="registerSubmit">إنشاء الحساب</button>
+      </form>
+      <div class="demo-credentials" id="demoCredentials">
+        <strong>بيانات أدمن تجريبية:</strong> admin@futuremart.com / Admin@2026
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-brand" href="#home"><img src="assets/futuremart-logo.svg" alt="Future Mart logo" width="178" height="55" /></a>
+      <div class="footer-links">
+        <a href="#shop" data-i18n="nav_shop">المتجر</a>
+        <a href="#policies" data-i18n="nav_policies">السياسات</a>
+        <a href="#track" data-i18n="nav_track">تتبع الطلب</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+      </div>
+
+        <div class="payment-badges" aria-label="Payment options">
+          <span>COD</span><span>Visa</span><span>Wallet</span><span>Secure</span>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_note">فيوتشر مارت متجر إلكتروني مستقل تُديره Future Dimensions for Consulting & Business Solutions.</p>
+      <p>© 2026 Future Mart. <span data-i18n="rights">كل الحقوق محفوظة.</span></p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/201123009008" target="_blank" rel="noopener" aria-label="WhatsApp support">WhatsApp</a>
+
+  <div class="modal" id="adminModal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeAdminModalOverlay"></div>
+    <div class="modal-card admin-modal-card" tabindex="-1">
+      <button class="modal-close" id="closeAdminModal" type="button" aria-label="Close admin dashboard">×</button>
+      <div id="adminModalContent"></div>
+    </div>
+  </div>
+
+
+
+  <nav class="mobile-bottom-nav" aria-label="Mobile quick actions">
+    <a href="#home"><span>⌂</span><small data-global-i18n="bottom_home">الرئيسية</small></a>
+    <a href="#categories"><span>▦</span><small data-global-i18n="bottom_categories">الأقسام</small></a>
+    <a href="#shop"><span>◎</span><small data-global-i18n="bottom_shop">المتجر</small></a>
+    <button type="button" onclick="openCart()"><span>🛒</span><small data-global-i18n="bottom_cart">السلة</small></button>
+  </nav>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="js/app.js?v=go-live-v19-final"></script>
+</body>
+</html>

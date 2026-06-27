@@ -1,0 +1,18 @@
+<svg width="300" height="72" viewBox="0 0 300 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldLine" x1="8" y1="8" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E2B54B"/>
+      <stop offset="1" stop-color="#D39B2F"/>
+    </linearGradient>
+  </defs>
+  <rect width="72" height="72" rx="20" fill="#102033"/>
+  <path d="M18 27H28L33 46H55" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 27L35 16H52L57 27" stroke="url(#goldLine)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 38V28" stroke="#25B7A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M35 28H45" stroke="#25B7A6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M45 46V28L54 37" stroke="#E2B54B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="53" r="3.5" fill="#E2B54B"/>
+  <circle cx="52" cy="53" r="3.5" fill="#E2B54B"/>
+  <text x="92" y="32" fill="#102033" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="800">Future Mart</text>
+  <text x="92" y="54" fill="#637083" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Smart shopping, every day</text>
+</svg>

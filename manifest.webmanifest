@@ -1,0 +1,16 @@
+{
+  "name": "Future Mart",
+  "short_name": "Future Mart",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#131921",
+  "icons": [
+    {
+      "src": "assets/futuremart-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "scope": "/"
+}
